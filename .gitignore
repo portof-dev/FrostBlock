@@ -1,0 +1,28 @@
+# --- .NET / C# ---
+bin/
+obj/
+out/
+publish/
+*.user
+*.suo
+*.cache
+.vs/
+
+# --- Segurança / Segredos (AppSec) ---
+.env
+.env.*
+*.secret
+*.secrets.json
+*.pfx
+*.key
+
+# --- Editores / IDEs ---
+.vscode/
+.idea/
+
+# --- Sistema Operacional ---
+Thumbs.db
+.DS_Store
+
+# --- Ambiente Local de Mentoria ---
+Agent/
