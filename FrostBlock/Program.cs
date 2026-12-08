@@ -1,10 +1,18 @@
+using Microsoft.EntityFrameworkCore;
+using FrostBlock.Data;
+
 var builder = WebApplication.CreateBuilder(args);
+
 
 // Add services to the container.
 
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+
+//!* ADICIONA O CONTEXTO DO BANCO DE DADOS AO CONTAINER DE INJEÇÃO de DEPENDENCIA
+builder.Services.AddDbContext<AppDbContext>(options =>
+options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 var app = builder.Build();
 
