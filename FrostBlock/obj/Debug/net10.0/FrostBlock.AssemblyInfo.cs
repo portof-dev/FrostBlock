@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FrostBlock")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bf81d4961c28b11a60d162d74249455fd72235ee")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5305cf9cb65d3fee818167201a0cc67bec247ded")]
 [assembly: System.Reflection.AssemblyProductAttribute("FrostBlock")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FrostBlock")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

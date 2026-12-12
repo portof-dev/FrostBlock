@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using FrostBlock.Data;
+using FrostBlock.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -9,6 +10,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+
+builder.Services.AddScoped<BlockCheckService>();
 
 //!* ADICIONA O CONTEXTO DO BANCO DE DADOS AO CONTAINER DE INJEÇÃO de DEPENDENCIA
 builder.Services.AddDbContext<AppDbContext>(options =>

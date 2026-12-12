@@ -33,7 +33,7 @@ public class BlockedItemsController : ControllerBase
     [HttpGet]
     public async Task<IActionResult> GetAll()
     {
-        var items = await _context.blockedItems.ToListAsync();
+        var items = await _context.BlockedItems.ToListAsync();
         return Ok(items);
     }
     //** POST: Cadastrar Um novo item para Bloqueio
@@ -55,7 +55,7 @@ public class BlockedItemsController : ControllerBase
             UserId = 1 // login fixado no 1 até ter login 
         };
 
-        _context.blockedItems.Add(BlockedItem);
+        _context.BlockedItems.Add(BlockedItem);
         await _context.SaveChangesAsync();
 
 

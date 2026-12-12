@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using FrostBlock.Models;
-using System.Security.Cryptography.X509Certificates;
+
 
 
 namespace FrostBlock.Data;
@@ -13,8 +13,8 @@ public class AppDbContext : DbContext
     } 
     //!! MAPEA AS ENTIDADES para Virarem tabela no banco de dados
     public DbSet<User> Users {get;set;}
-    public DbSet<BlockedItem> blockedItems {get;set;}
-    public DbSet<FocusSession> focusSessions {get;set;}
+    public DbSet<BlockedItem> BlockedItems {get;set;}
+    public DbSet<FocusSession> FocusSessions {get;set;}
 
     public DbSet<BlockedSchedule> BlockedSchedules {get;set;}
 }

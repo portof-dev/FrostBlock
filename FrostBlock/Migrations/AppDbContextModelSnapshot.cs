@@ -46,7 +46,7 @@ namespace FrostBlock.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("blockedItems");
+                    b.ToTable("BlockedItems");
                 });
 
             modelBuilder.Entity("FrostBlock.Models.BlockedSchedule", b =>
@@ -103,7 +103,7 @@ namespace FrostBlock.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("focusSessions");
+                    b.ToTable("FocusSessions");
                 });
 
             modelBuilder.Entity("FrostBlock.Models.User", b =>
