@@ -4,7 +4,6 @@ using FrostBlock.DTOs;
 using FrostBlock.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.VisualBasic;
 
 
 namespace FrostBlock.Controllers;
@@ -46,8 +45,15 @@ public class BlockedItemsController : ControllerBase
             return BadRequest (new { message = "O alvo (Target) não pode ser vazio."});
         }
 
+        //? EVITA Cadastar o mesmo site duas vezes 
+        var jaExiste = await _context.BlockedItems.AnyAsync(i => i.Target.ToLower() == dto.Target.ToLower());
+        if (jaExiste)
+        {
+            return Conflict(new {message = "Este item já está Cadastrado."});
+        }
 
-        var BlockedItem = new BlockedItem
+
+        var blockedItem = new BlockedItem
         {
             Target = dto.Target,
             Type = dto.Type,
@@ -55,11 +61,11 @@ public class BlockedItemsController : ControllerBase
             UserId = 1 // login fixado no 1 até ter login 
         };
 
-        _context.BlockedItems.Add(BlockedItem);
+        _context.BlockedItems.Add(blockedItem);
         await _context.SaveChangesAsync();
 
 
-        return CreatedAtAction(nameof(GetAll), new { id =  BlockedItem.Id}, BlockedItem);
+        return CreatedAtAction(nameof(GetAll), new { id =  blockedItem.Id}, blockedItem);
     }
 }
 
