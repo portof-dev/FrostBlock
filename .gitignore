@@ -1,0 +1,20 @@
+# ===== .NET =====
+bin/
+obj/
+
+# ===== Visual Studio / VS Code =====
+.vs/
+*.user
+*.suo
+
+# ===== Pacotes / build =====
+*.nupkg
+packages/
+
+# ===== Configurações locais com segredos =====
+*.env
+appsettings.*.local.json
+
+# ===== Sistema =====
+.DS_Store
+Thumbs.db
