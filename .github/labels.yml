@@ -1,0 +1,26 @@
+# Labels do quadro Scrumban do FrostBlock.
+# Fonte da verdade declarativa. Para aplicar no GitHub, rode: scripts/create-labels.ps1
+
+- name: feature
+  description: Nova funcionalidade ou melhoria
+  color: "1D76DB"
+
+- name: bug
+  description: Comportamento incorreto ou defeito
+  color: "D73A4A"
+
+- name: estudo
+  description: Estudo, pesquisa ou aprendizado (classe de serviço intangível)
+  color: "5319E7"
+
+- name: refactor
+  description: Refatoração sem mudança de comportamento externo
+  color: "FBCA04"
+
+- name: docs
+  description: Documentação e material de apoio
+  color: "0075CA"
+
+- name: blocked
+  description: Travada por dependência ou dúvida - não ocupa WIP
+  color: "000000"
